@@ -529,3 +529,5 @@ carpe diem(All human writing carries an autobiographical meaning)
    power_of_life_inner_peace
 
    fupan4_20260630
+
+   info_take_in

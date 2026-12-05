@@ -531,3 +531,6 @@ carpe diem(All human writing carries an autobiographical meaning)
    fupan4_20260630
 
    info_take_in
+   
+   fan_ren_xing_in_stock
+   

@@ -533,4 +533,6 @@ carpe diem(All human writing carries an autobiographical meaning)
    info_take_in
    
    fan_ren_xing_in_stock
+
+   rebang_and_36kr
    

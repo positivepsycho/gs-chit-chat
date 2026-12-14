@@ -13,7 +13,7 @@
 How to fix your entire life in 1 day. do this before 2026 --DAN KOE
 --------------------------------------------------------------------------------
 
-Dan Koe《How to fix your entire life in 1 day》中英对照全文（完整版无删减）
+Dan Koe《How to fix your entire life in 1 day:https://thedankoe.com/
 --------------------------------------------------------------------------------------------
 
 陆家嘴幽灵
